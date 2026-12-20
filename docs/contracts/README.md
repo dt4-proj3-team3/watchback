@@ -20,3 +20,8 @@ docs/contracts/
 - App 계약은 Gold 결과가 PostgreSQL·Backend 등 애플리케이션 경계로 전달되는 형식을 설명합니다.
 - 실행 가능한 DDL과 변경 순서는 `fabric/workspace/migrations/`에서 관리합니다.
 - 스키마를 변경하는 작업은 Migration Notebook과 관련 계약 문서를 같은 변경에서 갱신합니다.
+## 현재 v6 계약
+
+- Silver: [Advisory GHSA](silver/advisory-ghsa.md), [GHSA CVSS](silver/ghsa-cvss.md), [Vulnerability Alias](silver/vuln-alias.md), [Affected](silver/affected.md), [Active CVE Set](silver/active-cve-set.md), [EPSS](silver/epss.md), [KEV](silver/kev.md)
+- Snapshot/DS: [Source Snapshot](silver/source-snapshot.md), [Signal Context](silver/signal-context.md), [DS Signal View](silver/ds-signal-view.md)
+- Gold/Web: [Meta Run](gold/meta-run.md), [Web Delivery](gold/web-delivery.md)
