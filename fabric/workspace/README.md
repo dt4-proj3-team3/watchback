@@ -9,8 +9,10 @@
 | [`migrations/`](migrations/) | Lakehouse 스키마·테이블·View 생성과 변경 | [`migrations/README.md`](migrations/README.md) |
 | [`orchestration/`](orchestration/) | 논리 실행과 Source Job의 시작·성공·실패 lifecycle 관리 | [`orchestration/README.md`](orchestration/README.md) |
 | [`transformation/silver/`](transformation/silver/) | GHSA·EPSS·KEV 변환, 검증과 DS 공개 | [`transformation/silver/README.md`](transformation/silver/README.md) |
+| [`transformation/bootstrap/`](transformation/bootstrap/) | 운영 시작 전 Bronze 이력 1회 적재 | [`transformation/bootstrap/README.md`](transformation/bootstrap/README.md) |
+| [`validation/`](validation/) | Silver 테이블 점검 Notebook | - |
 
-현재 저장소에는 `analysis`, `ingestion`, `validation` 폴더의 Fabric 원본이 없다. 존재하지 않는 실행 경로를 완료된 것으로 가정하지 않는다.
+현재 저장소에는 `analysis`, `ingestion` 폴더의 Fabric 원본이 없다. 존재하지 않는 실행 경로를 완료된 것으로 가정하지 않는다.
 
 ## 처음 확인할 순서
 
